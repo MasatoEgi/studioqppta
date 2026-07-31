@@ -4,6 +4,10 @@
     box-sizing: border-box;
 }
 
+body {
+  font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif;
+}
+
 header {
     width: 100%;
     padding:  0 40px;
@@ -162,6 +166,7 @@ nav ul li a {
     font-size: 15px;
     color: #555;
     line-height: 1.8;
+    margin-bottom: 12px;
 }
 
 #contact {
@@ -187,9 +192,8 @@ footer a {
 
 .work-detail {
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     gap: 40px;
-    text-align: left;
     padding: 40px 0;
     border-bottom: 1px solid #eee;
 }
@@ -200,6 +204,10 @@ footer a {
     object-fit: cover;
     border-radius: 12px;
     flex-shrink: 0;
+}
+
+.work-detail-text {
+    text-align: left;
 }
 
 .work-detail-text h2 {
@@ -259,4 +267,49 @@ footer a {
 
 .privacy-ja h3, .privacy-en h3 {
     margin-top: 32px;
+}
+
+@media (max-width: 768px) {
+  .Games-grid {
+    grid-template-columns: 1fr;
+  }
+  .header-inner {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  header {
+    height: auto;
+    padding: 16px 40px;
+  }
+
+  .logo {
+    text-align: center;
+  }
+
+  .logo img {
+    display: block;
+    margin: 0 auto;
+    transform: translateX(18px);
+  }
+
+  .profile-text p {
+    text-align: left;
+  }
+
+  .work-detail {
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .work-detail img {
+    width: 80%;
+    height: auto;
+  }
+
+  .work-detail-text {
+    text-align: left;
+    width: 100%;
+  }
 }
